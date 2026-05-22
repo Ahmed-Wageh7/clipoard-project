@@ -4,8 +4,9 @@
 
 body {
   background-image: url("../images/bg-header-desktop.png");
+  background-position: top center;
   background-repeat: no-repeat;
-  background-size: contain;
+  background-size: 100% auto;
 }
 
 @media (max-width: 567px) {
@@ -14,26 +15,126 @@ body {
   }
 }
 
-.section-container {
-  @apply max-w-6xl mx-auto text-center px-10;
-}
-.btn-container {
-  @apply flex flex-col justify-center w-full space-y-6 text-xl text-white md:flex-row md:space-y-0 md:space-x-4;
-}
-.section-content {
-  @apply max-w-3xl mx-auto leading-9 text-center text-grayishBlue;
-}
-
 @layer base {
-  h3 {
-    @apply mb-8 text-4xl font-bold text-darkGrayishBlue md:text-5xl;
+  html {
+    scroll-behavior: smooth;
   }
-  h5 {
-    @apply mb-2 text-2xl font-bold text-darkGrayishBlue;
+
+  a,
+  button,
+  summary {
+    @apply outline-none focus-visible:ring-4 focus-visible:ring-strongCyan/30 focus-visible:ring-offset-2;
+  }
+
+  summary {
+    @apply cursor-pointer list-none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
   }
 }
 
-.ficon:hover {
-  filter: invert(53%) sepia(68%) saturate(434%) hue-rotate(121deg)
-    brightness(101%) contrast(94%);
+@layer components {
+  .section-container {
+    @apply mx-auto max-w-6xl px-6 text-center sm:px-10;
+  }
+
+  .section-content {
+    @apply mx-auto max-w-3xl leading-8 text-grayishBlue;
+  }
+
+  .section-title {
+    @apply text-3xl font-semibold text-darkGrayishBlue sm:text-4xl md:text-5xl;
+  }
+
+  .eyebrow {
+    @apply mb-4 text-sm font-semibold uppercase text-strongCyan;
+  }
+
+  .btn-container {
+    @apply flex w-full flex-col items-center justify-center gap-4 text-base font-semibold sm:flex-row;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    @apply inline-flex min-h-14 w-full items-center justify-center rounded-full px-8 text-white shadow-lg transition duration-200 hover:-translate-y-0.5 hover:shadow-xl sm:w-auto;
+  }
+
+  .btn-primary {
+    @apply bg-strongCyan shadow-strongCyan/30 hover:bg-cyan-500;
+  }
+
+  .btn-secondary {
+    @apply bg-lightBlue shadow-lightBlue/30 hover:bg-indigo-400;
+  }
+
+  .nav-link,
+  .footer-link {
+    @apply transition hover:text-strongCyan;
+  }
+
+  .metric-card {
+    @apply rounded-lg border border-slate-100 bg-white/80 p-5 shadow-sm backdrop-blur;
+  }
+
+  .metric-value {
+    @apply block text-3xl font-semibold text-darkGrayishBlue;
+  }
+
+  .metric-label {
+    @apply mt-2 block text-sm font-semibold text-grayishBlue;
+  }
+
+  .feature-item {
+    @apply flex flex-col items-center gap-4 rounded-lg border border-slate-100 bg-white p-6 shadow-sm sm:flex-row sm:items-start;
+  }
+
+  .feature-number {
+    @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-cyan-50 text-sm font-semibold text-strongCyan;
+  }
+
+  .feature-title {
+    @apply text-2xl font-semibold text-darkGrayishBlue;
+  }
+
+  .feature-copy,
+  .tool-copy,
+  .faq-item p {
+    @apply mt-3 leading-7 text-grayishBlue;
+  }
+
+  .tool-card {
+    @apply flex min-h-72 flex-col items-center rounded-lg border border-slate-100 bg-white p-8 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .tool-title {
+    @apply mt-8 text-2xl font-semibold text-darkGrayishBlue;
+  }
+
+  .faq-item {
+    @apply rounded-lg border border-slate-100 bg-white p-6 shadow-sm;
+  }
+
+  .faq-item summary {
+    @apply relative pr-10 text-lg font-semibold text-darkGrayishBlue;
+  }
+
+  .faq-item summary::after {
+    content: "+";
+    @apply absolute right-0 top-0 text-2xl leading-6 text-strongCyan;
+  }
+
+  .faq-item[open] summary::after {
+    content: "-";
+  }
+
+  .social-link {
+    @apply rounded-full transition hover:scale-110;
+  }
+
+  .social-link:hover img {
+    filter: invert(53%) sepia(68%) saturate(434%) hue-rotate(121deg)
+      brightness(101%) contrast(94%);
+  }
 }

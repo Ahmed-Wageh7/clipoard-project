@@ -4,254 +4,277 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Clipboard is a responsive Tailwind CSS landing page for a cloud clipboard manager."
+    />
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@200;400;600&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Clipboard Website</title>
+    <title>Clipboard - Tailwind Landing Page</title>
   </head>
-  <body>
-    <!-- hero section -->
-    <section id="hero">
-      <div class="section-container mb-40 pt-16">
-        <img src="images/logo.svg" alt="" class="mx-auto my-16" />
+  <body class="min-h-screen bg-white font-sans text-darkGrayishBlue antialiased">
+    <header>
+      <nav
+        class="mx-auto flex max-w-6xl items-center justify-between px-6 py-8 sm:px-10"
+        aria-label="Primary navigation"
+      >
+        <a href="#hero" aria-label="Clipboard home">
+          <img src="images/logo.svg" alt="" class="h-12 w-12" />
+        </a>
 
-        <h3>A history of everything you copy</h3>
-        <p class="mb-10 text-2xl section-content">
-          Clipboard allows you to track and organize everything you copy.
-          Instantly access your clipboard on all your devices. Download for iOS
-        </p>
-
-        <!-- buttons -->
-        <div class="btn-container">
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-strongCyan duration-200 hover:opacity-80"
-          >
-            Download For iOS</a
-          >
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-lightBlue duration-200 hover:opacity-80"
-          >
-            Download For Mac</a
-          >
+        <div class="hidden items-center gap-8 text-sm font-semibold text-grayishBlue md:flex">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#workflow" class="nav-link">Workflow</a>
+          <a href="#faq" class="nav-link">FAQ</a>
         </div>
-      </div>
-    </section>
 
-    <!-- snppets section -->
-    <section id="snippets">
-      <div class="section-container mb-20">
-        <h3>keep track of your snippet</h3>
+        <a href="#download" class="hidden rounded-full border border-strongCyan px-5 py-2 text-sm font-semibold text-strongCyan transition hover:bg-strongCyan hover:text-white md:inline-flex">
+          Download
+        </a>
+      </nav>
 
-        <p class="section-content mb-26 text-xl">
-          Clipboard instantly stores any item you copy in the cloud, meaning you
-          can access your snippets immediately on all your devices. Our Mac and
-          iOS apps will help you organize everything.
+      <section id="hero" class="section-container pb-24 pt-10 md:pb-32 md:pt-14">
+        <img src="images/logo.svg" alt="" class="mx-auto mb-12 h-24 w-24 md:h-28 md:w-28" />
+
+        <p class="eyebrow">Cloud clipboard for modern teams</p>
+        <h1 class="mx-auto max-w-4xl text-4xl font-semibold tracking-normal text-darkGrayishBlue sm:text-5xl md:text-6xl">
+          A smarter history for everything you copy
+        </h1>
+        <p class="section-content mt-6 text-lg md:text-xl">
+          Clipboard keeps your copied text, links, and assets organized across
+          every device, so your best ideas are never lost between tabs.
         </p>
-      </div>
-    </section>
 
-    <!-- feature secrion -->
-    <section id="features">
-      <div class="section-container my-20">
-        <div class="relative flex flex-col md:flex-row md:space-x-32">
-          <!-- Image -->
-          <div class="md:w-1/2">
+        <div class="btn-container mt-10">
+          <a href="#download" class="btn-primary">Download for iOS</a>
+          <a href="#download" class="btn-secondary">Download for Mac</a>
+        </div>
+
+        <div class="mt-16 grid gap-4 text-left sm:grid-cols-3">
+          <div class="metric-card">
+            <span class="metric-value">2.4M+</span>
+            <span class="metric-label">Snippets saved daily</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">99.9%</span>
+            <span class="metric-label">Sync reliability</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">4.9/5</span>
+            <span class="metric-label">Average user rating</span>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section-container py-20" aria-labelledby="snippets-title">
+        <p class="eyebrow">Instant search</p>
+        <h2 id="snippets-title" class="section-title">Keep track of your snippets</h2>
+        <p class="section-content mt-5 text-lg">
+          Clipboard stores anything you copy in the cloud and makes it available
+          immediately on Mac, iPhone, and iPad. Filter by app, project, tag, or
+          content without breaking your flow.
+        </p>
+      </section>
+
+      <section id="features" class="overflow-hidden py-16 md:py-24" aria-labelledby="features-title">
+        <div class="mx-auto grid max-w-7xl items-center gap-14 px-6 sm:px-10 lg:grid-cols-[1.05fr_0.95fr] lg:px-0">
+          <div class="relative">
+            <div class="absolute inset-8 -z-10 rounded-lg bg-cyan-50"></div>
             <img
               src="images/image-computer.png"
-              alt=""
-              class="md:absolute top-0 right-[50%]"
+              alt="Clipboard desktop dashboard showing saved snippets"
+              class="mx-auto w-full max-w-3xl lg:-ml-16"
             />
           </div>
 
-          <!-- Items Container -->
-          <div
-            class="flex flex-col mt-16 mb-24 space-y-12 text-xl md:w-1/2 md:mb-60 md:text-left md:pl-16"
-          >
-            <!-- Item 1 -->
-            <div>
-              <h5>Quick Search</h5>
-              <p class="max-w-md text-grayishBlue">
-                Easily search your snippets by content, category, web address,
-                application, and more.
-              </p>
-            </div>
-            <!-- Item 2 -->
-            <div>
-              <h5>iCloud Sync</h5>
-              <p class="max-w-md text-grayishBlue">
-                Instantly saves and syncs snippets across all your devices.
-              </p>
-            </div>
-            <!-- Item 3 -->
-            <div>
-              <h5>Completely History</h5>
-              <p class="max-w-md text-grayishBlue">
-                Retrieve any snippets from the first moment you started using
-                the app.
-              </p>
+          <div class="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
+            <p class="eyebrow">Built for focus</p>
+            <h2 id="features-title" class="section-title">Find, sync, and reuse work faster</h2>
+            <div class="mt-10 space-y-8">
+              <article class="feature-item">
+                <span class="feature-number">01</span>
+                <div>
+                  <h3 class="feature-title">Quick Search</h3>
+                  <p class="feature-copy">
+                    Search by text, category, source app, web address, or custom
+                    label in milliseconds.
+                  </p>
+                </div>
+              </article>
+              <article class="feature-item">
+                <span class="feature-number">02</span>
+                <div>
+                  <h3 class="feature-title">iCloud Sync</h3>
+                  <p class="feature-copy">
+                    Save once and continue on every device with encrypted,
+                    background syncing.
+                  </p>
+                </div>
+              </article>
+              <article class="feature-item">
+                <span class="feature-number">03</span>
+                <div>
+                  <h3 class="feature-title">Complete History</h3>
+                  <p class="feature-copy">
+                    Restore the link, quote, or command you copied weeks ago
+                    with a searchable timeline.
+                  </p>
+                </div>
+              </article>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="access">
-      <div class="section-container my-20">
-        <h3>Access Clipboard Anywhere</h3>
-        <p class="section-content mb-24 text-xl">
-          Whether you are on the go, or at your computer, you can access all
-          your Clipboard snippets in a few simple clicks.
+      <section class="section-container py-20" aria-labelledby="access-title">
+        <p class="eyebrow">Everywhere you work</p>
+        <h2 id="access-title" class="section-title">Access Clipboard anywhere</h2>
+        <p class="section-content mt-5 text-lg">
+          Whether you are commuting, presenting, coding, or planning, your
+          snippets stay ready in a clean interface that adapts to every screen.
         </p>
+        <img
+          src="images/image-devices.png"
+          alt="Clipboard app displayed on tablet and mobile screens"
+          class="mx-auto mt-16 w-full max-w-4xl"
+        />
+      </section>
 
-        <img src="images/image-devices.png" alt="" class="mx-auto" />
-      </div>
-    </section>
+      <section id="workflow" class="bg-softGray py-20 md:py-24" aria-labelledby="workflow-title">
+        <div class="section-container">
+          <p class="eyebrow">Workflow tools</p>
+          <h2 id="workflow-title" class="section-title">Supercharge your workflow</h2>
+          <p class="section-content mt-5 text-lg">
+            Practical tools for cleaning, organizing, previewing, and sharing
+            copied content with less manual work.
+          </p>
 
-    <!-- super charge section -->
-    <section id="supercharge">
-      <div class="section-container my-20">
-        <h3>super charge your workflow</h3>
-        <p class="section-content mb-16">
-          We've got the tools to boost your productivity.
-        </p>
-
-        <!-- items container -->
-        <div
-          class="flex flex-col items-center justify-between space-y-16 md:flex-row md:space-y-0 md:space-x-12"
-        >
-          <!-- item one  -->
-          <div class="flex flex-col items-center space-y-5">
-            <img src="images/icon-blacklist.svg" alt="" class="mb-6" />
-            <h5>create blacklists</h5>
-            <p class="max-w-md text-grayishBlue">
-              Easily search your snippets by content, category, web address,
-              application, and more.
-            </p>
-          </div>
-          <div class="flex flex-col items-center space-y-5">
-            <img src="images/icon-text.svg" alt="" class="mb-6" />
-            <h5>Plain Text Snippets</h5>
-            <p class="max-w-md text-grayishBlue">
-              Remove unwanted formatting from copied text for a consistent look.
-            </p>
-          </div>
-          <div class="flex flex-col items-center space-y-5">
-            <img src="images/icon-preview.svg" alt="" class="mb-6" />
-            <h5>Sneak Preview</h5>
-            <p class="max-w-md text-grayishBlue">
-              > Quick preview of all snippets on your Clipboard for easy access.
-            </p>
+          <div class="mt-16 grid gap-6 text-center md:grid-cols-3">
+            <article class="tool-card">
+              <img src="images/icon-blacklist.svg" alt="" class="mx-auto h-10 w-10" />
+              <h3 class="tool-title">Create Blacklists</h3>
+              <p class="tool-copy">
+                Exclude sensitive apps and websites from automatic clipboard
+                saving.
+              </p>
+            </article>
+            <article class="tool-card">
+              <img src="images/icon-text.svg" alt="" class="mx-auto h-10 w-10" />
+              <h3 class="tool-title">Plain Text Snippets</h3>
+              <p class="tool-copy">
+                Strip unwanted formatting before pasting into emails, docs, or
+                code comments.
+              </p>
+            </article>
+            <article class="tool-card">
+              <img src="images/icon-preview.svg" alt="" class="mx-auto h-10 w-10" />
+              <h3 class="tool-title">Sneak Preview</h3>
+              <p class="tool-copy">
+                Preview text, links, and media before sending them into your
+                active workspace.
+              </p>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- references section -->
-    <section id="references">
-      <div
-        class="flex flex-col items-center justify-between max-w-6xl px-10 mx-auto space-y-16 my-44 md:flex-row md:space-y-0"
-      >
-        <img src="images/logo-google.png" alt="" />
-        <img src="images/logo-ibm.png" alt="" />
-        <img src="images/logo-microsoft.png" alt="" />
-        <img src="images/logo-hp.png" alt="" />
-        <img src="images/logo-vector-graphics.png" alt="" />
-      </div>
-    </section>
-
-    <!-- bottom cta section  -->
-    <section id="bottom">
-      <div class="section-container my-20">
-        <h3>Clipboard for iOS And MacOS</h3>
-        <p class="section-content mb-10">
-          Available for free on the App Store. Download for Mac or iOS, sync
-          with iCloud and you're ready to start adding to your clipboard.
-        </p>
-
-        <!-- btn container  -->
-        <div class="btn-container">
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-strongCyan duration-200 hover:opacity-80"
-          >
-            Download For iOS</a
-          >
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-lightBlue duration-200 hover:opacity-80"
-          >
-            Download For Mac</a
-          >
+      <section class="py-20" aria-label="Trusted by companies">
+        <div class="mx-auto grid max-w-6xl items-center gap-12 px-10 opacity-75 sm:grid-cols-2 md:grid-cols-5">
+          <img src="images/logo-google.png" alt="Google" class="mx-auto" />
+          <img src="images/logo-ibm.png" alt="IBM" class="mx-auto" />
+          <img src="images/logo-microsoft.png" alt="Microsoft" class="mx-auto" />
+          <img src="images/logo-hp.png" alt="HP" class="mx-auto" />
+          <img src="images/logo-vector-graphics.png" alt="Vector Graphics" class="mx-auto sm:col-span-2 md:col-span-1" />
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- the footer  -->
-    <footer class="bg-gray-50">
-      <div class="section-container">
-        <div class="flex flex-col items-center justify-between md:flex-row">
-          <!-- Image -->
-          <img src="images/logo.svg" alt="" class="scale-50" />
-          <!-- Container for Menus & Social -->
-          <div
-            class="flex flex-col items-center justify-between flex-1 mb-10 space-y-6 md:flex-row md:mb-0 md:space-y-0 text-grayishBlue"
-          >
-            <!-- Menus -->
-            <div
-              class="flex flex-col space-y-4 md:flex-row md:ml-24 md:space-x-24 md:space-y-0"
-            >
-              <!-- Menu 1 -->
-              <div class="flex flex-col space-y-4 text-center md:text-left">
-                <div><a href="#" class="hover:text-strongCyan">FAQs</a></div>
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Contact Us</a>
-                </div>
-              </div>
-              <!-- Menu 2 -->
-              <div class="flex flex-col space-y-4 text-center md:text-left">
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Privacy Policy</a>
-                </div>
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Press Kit</a>
-                </div>
-              </div>
-              <!-- Menu 3 -->
-              <div class="flex flex-col space-y-4 text-center md:text-left">
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Install Guide</a>
-                </div>
-              </div>
-            </div>
+      <section id="faq" class="section-container py-20" aria-labelledby="faq-title">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title" class="section-title">Everything needed for launch</h2>
 
-            <!-- Social Icons -->
-            <div class="flex justify-between w-32 py-1">
-              <a href="#"
-                ><img
-                  src="images/icon-facebook.svg"
-                  alt=""
-                  class="duration-200 ficon"
-              /></a>
-              <a href="#"
-                ><img
-                  src="images/icon-twitter.svg"
-                  alt=""
-                  class="duration-200 ficon"
-              /></a>
-              <a href="#"
-                ><img
-                  src="images/icon-instagram.svg"
-                  alt=""
-                  class="duration-200 ficon"
-              /></a>
-            </div>
+        <div class="mx-auto mt-12 grid max-w-5xl gap-5 text-left md:grid-cols-2">
+          <details class="faq-item" open>
+            <summary>Does Clipboard work offline?</summary>
+            <p>
+              Yes. New snippets are saved locally first, then sync when your
+              connection returns.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I organize snippets by project?</summary>
+            <p>
+              Use tags, collections, and source filters to keep research, code,
+              and writing workflows separate.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Is sensitive content protected?</summary>
+            <p>
+              Blacklists, device-level security, and encrypted sync help keep
+              private data out of shared histories.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Which devices are supported?</summary>
+            <p>
+              Clipboard is designed for macOS and iOS, with responsive layouts
+              for desktop, tablet, and phone screens.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="download" class="bg-darkGrayishBlue px-6 py-20 text-white sm:px-10">
+        <div class="mx-auto max-w-5xl text-center">
+          <p class="eyebrow text-cyan-200">Ready when you are</p>
+          <h2 class="mx-auto max-w-3xl text-3xl font-semibold sm:text-4xl md:text-5xl">
+            Clipboard for iOS and macOS
+          </h2>
+          <p class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-200">
+            Download for free, connect iCloud, and start building a cleaner
+            clipboard history in minutes.
+          </p>
+
+          <div class="btn-container mt-10">
+            <a href="#" class="btn-primary">Download for iOS</a>
+            <a href="#" class="btn-secondary">Download for Mac</a>
           </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-softGray">
+      <div class="mx-auto flex max-w-6xl flex-col items-center gap-10 px-10 py-12 md:flex-row md:items-start md:justify-between">
+        <a href="#hero" aria-label="Clipboard home">
+          <img src="images/logo.svg" alt="" class="h-14 w-14" />
+        </a>
+
+        <nav class="grid gap-4 text-center text-grayishBlue sm:grid-cols-3 sm:text-left md:flex-1 md:px-16" aria-label="Footer navigation">
+          <a href="#" class="footer-link">FAQs</a>
+          <a href="#" class="footer-link">Contact Us</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Press Kit</a>
+          <a href="#" class="footer-link">Install Guide</a>
+        </nav>
+
+        <div class="flex items-center gap-6">
+          <a href="#" aria-label="Facebook" class="social-link">
+            <img src="images/icon-facebook.svg" alt="" class="h-6 w-6" />
+          </a>
+          <a href="#" aria-label="Twitter" class="social-link">
+            <img src="images/icon-twitter.svg" alt="" class="h-6 w-6" />
+          </a>
+          <a href="#" aria-label="Instagram" class="social-link">
+            <img src="images/icon-instagram.svg" alt="" class="h-6 w-6" />
+          </a>
         </div>
       </div>
     </footer>
